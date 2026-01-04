@@ -1,0 +1,28 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: rgb(65, 63, 63);
+}
+.nav-link{
+  color: rgb(178, 223, 223);
+}
+.container{
+  background-color: rgb(77, 74, 74);
+}
+.text, th, td{
+  color: rgb(208, 222, 222);
+}
+.div1{
+  background-color: rgb(86, 48, 9);
+}
+.div2{
+  background-color: rgb(3, 64, 24);
+}
+.div3{
+  background-color: rgb(3, 132, 48);
+}
+table, th, tr, tbody{
+  background-color: rgb(77, 74, 74);
+}
